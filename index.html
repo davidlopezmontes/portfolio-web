@@ -7,17 +7,23 @@
     <link rel="stylesheet" href="css/style.css">
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
-    <title>Hola</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Metal+Mania&family=New+Rocker&family=Pirata+One&display=swap" rel="stylesheet">
+    <!-- Iconos -->
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+    
+    <title>Ticket World</title>
+
 </head>
-<body class = "font-[Nosifer] bg-gradient-to-t fom-[#fbc23b] to-[#a6c1ee] h-screen">
+<body class="font-[Nosifer] bg-gradient-to-t from-[#000000] to-[#a6c1ee] min-h-screen">
     <header class="bg-white">
         <nav class="flex justify-between items-center w-[92%] mx-auto">
             <div>
                 <!-- Sustituir esta imagen por mi logo -->
                 <img class="w-24" src="https://cdn-icons-png.flaticon.com/512/5968/5968204.png" alt="...">
             </div>
-            <div class="md:static absolute bg-white md:min-h-fit min-h-[60vh] left-0 top-[-100%] md:w-auto w-full flex items-center px-5">
-                <ul class="flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-8">
+            <div class="nav-links md:static absolute bg-white md:min-h-fit min-h-[60vh] left-0 top-[-100%] md:w-auto w-full flex items-center px-5">
+                <ul class="flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-8 text-xl">
                     <li>
                         <a class="hover:text-gray-500" href="#">HOME</a>
                     </li>
@@ -34,10 +40,41 @@
             </div>
             <div class="flex items-center gap-6">
                 <button class="bg-[#a6c1ee] text-white px-5 py-2 hover:bg-[#87acec] cursor-pointer">Registrarse</button>
-                <img name ="menu" src="img/barras.png" alt="Menú" class="w-8 h-8 cursor-pointer md:hidden">
+                <ion-icon onclick="onToggleMenu(this)" name="menu" class="text-3xl cursor-pointer md:hidden"></ion-icon>
+                <!--<img name ="menu" src="img/barras.png" alt="Menú" class="w-8 h-8 cursor-pointer md:hidden">-->
             </div>
         </nav>
     </header>
+
+    <main>
+
+        <section class="section1">
+            <img src="img/pexels-fausto-ferreira-2159402204-36675302.jpg" alt="">
+            <div class="texto-foto">
+                <p>¡POSITION : ABSOLUTE VUELVE A ESPAÑA!</p>
+                <p>10 Y 12 DE DICIEMBRE EN EL COLISEO DE A CORUÑA</p>
+            </div>
+        </section>
+
+        <section class="section2">
+            <img src="" alt="">
+            <h1>¡PREVENTA ACTIVA AHORA!</h1>
+        </section>
+        
+
+        
+
+    </main>
+
+
+    <script>
+        const navLinks = document.querySelector('.nav-links')
+        function  onToggleMenu(e){
+            e.name = e.name === 'menu' ? 'close' : 'menu'
+            navLinks.classList.toggle('top-[-100%]')
+            navLinks.classList.toggle('top-24')
+        }
+    </script>
 
 </body>
 
