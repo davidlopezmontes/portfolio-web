@@ -56,7 +56,7 @@ body {
     cursor: pointer;
 }
 
-.section2 button:hover {
+.section2 a:hover {
     background-color: transparent;
 }
 
