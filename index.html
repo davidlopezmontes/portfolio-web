@@ -13,6 +13,9 @@
         href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Metal+Mania&family=New+Rocker&family=Pirata+One&display=swap"
         rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap"
+        rel="stylesheet">
     <!-- Iconos -->
     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
@@ -25,7 +28,7 @@
 </head>
 
 <body class="font-[Nosifer] bg-gradient-to-t from-[#000000] to-[#a6c1ee] min-h-screen">
-    <header class="bg-white">
+    <header class="bg-white" z-50>
         <nav class="flex justify-between items-center w-[94%] mx-auto">
             <div>
                 <!-- Sustituir esta imagen por mi logo -->
@@ -36,22 +39,24 @@
                 <ul
                     class="flex md:flex-row flex-col items-center md:gap-4 lg:gap-8 gap-12 text-xl md:text-lg lg:text-2xl">
                     <li>
-                        <a class="hover:text-gray-500" href="#">INICIO</a>
+                        <a class="hover:text-gray-500" href="index.html">INICIO</a>
                     </li>
                     <li>
-                        <a class="hover:text-gray-500" href="#">ENTRADAS</a>
+                        <a class="hover:text-gray-500" href="entradas.html">ENTRADAS</a>
                     </li>
                     <li>
-                        <a class="hover:text-gray-500" href="#">GUÍA</a>
+                        <a class="hover:text-gray-500" href="guia.html">GUÍA</a>
                     </li>
                     <li>
-                        <a class="hover:text-gray-500" href="#">ARTISTAS</a>
+                        <a class="hover:text-gray-500" href="artistas.html">ARTISTAS</a>
                     </li>
                 </ul>
             </div>
             <div class="flex items-center gap-6">
-                <button
-                    class="bg-[#a6c1ee] text-white text-base md:text-xl lg:text-2xl px-5 py-2 hover:bg-[#87acec] cursor-pointer">Registrarse</button>
+                <a href="#formulario"
+                    class="bg-[#a6c1ee] text-white text-base md:text-xl lg:text-2xl px-5 py-2 hover:bg-[#87acec] cursor-pointer inline-block">
+                    Registrarse
+                </a>
                 <ion-icon onclick="onToggleMenu(this)" name="menu" class="text-3xl cursor-pointer md:hidden"></ion-icon>
                 <!--<img name ="menu" src="img/barras.png" alt="Menú" class="w-8 h-8 cursor-pointer md:hidden">-->
             </div>
@@ -71,27 +76,27 @@
         <section class="section2">
             <img src="" alt="">
             <h1 class="titulos">¡PREVENTA ACTIVA AHORA!</h1>
-            <button class="bg-[#a6c1ee] text-white px-5 py-2 hover:bg-[#87acec] cursor-pointer">Comprar
-                entradas</button>
+            <a href="entradas.html" class="bg-[#a6c1ee] text-white px-5 py-2 hover:bg-[#87acec] cursor-pointer">Comprar
+                entradas</a>
         </section>
 
         <section class="section3">
             <div class="container">
-                <a href="#" class="card">
+                <a href="entradas.html" class="card">
                     <div class="imagen-entrada"></div>
                     <div class="detalle">
                         <h2>ENTRADA GENERAL</h2>
                     </div>
                 </a>
 
-                <a href="#" class="card">
+                <a href="entradas.html" class="card">
                     <div class="imagen-entrada_2"></div>
                     <div class="detalle_2">
                         <h2>ENTRADA PLUS</h2>
                     </div>
                 </a>
 
-                <a href="#" class="card">
+                <a href="entradas.html" class="card">
                     <div class="imagen-entrada_3"></div>
                     <div class="detalle_3">
                         <h2>ENTRADA VIP</h2>
@@ -103,80 +108,80 @@
     </main>
 
     <footer class="footer">
-    <div class="enlaces">
-        <div class="social">
-            <a href="https://instagram.com" target="_blank">
-                <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-            <a href="https://tiktok.com" target="_blank">
-                <ion-icon name="logo-tiktok"></ion-icon>
-            </a>
-            <a href="https://youtube.com" target="_blank">
-                <ion-icon name="logo-youtube"></ion-icon>
-            </a>
-            <a href="https://x.com" target="_blank">
-                <ion-icon name="logo-x"></ion-icon>
-            </a>
-        </div>
-
-        <div class="nav-section">
-            <nav>
-                <a href="#">INICIO</a>
-                <p>.</p>
-                <a href="#">ENTRADAS</a>
-                <p>.</p>
-                <a href="#">GUÍA</a>
-                <p>.</p>
-                <a href="#">ARTISTAS</a>
-            </nav>  
-        </div>
-
-        <!-- Formulario colocado antes del copyright -->
-        <div class="formulario">
-            <div class="cabecera-formulario">
-                <div class="contact-header">
-                    <h2 class="contact-title">NO TE PIERDAS NADA</h2>
-                    <p class="contact-subtitle">REGÍSTRATE PARA ENTERARTE DE LAS ÚLTIMAS NOTICIAS</p>
-                </div>
+        <div class="enlaces">
+            <div class="social">
+                <a href="https://instagram.com" target="_blank">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                </a>
+                <a href="https://tiktok.com" target="_blank">
+                    <ion-icon name="logo-tiktok"></ion-icon>
+                </a>
+                <a href="https://youtube.com" target="_blank">
+                    <ion-icon name="logo-youtube"></ion-icon>
+                </a>
+                <a href="https://x.com" target="_blank">
+                    <ion-icon name="logo-x"></ion-icon>
+                </a>
             </div>
 
-            <form class="contact-form">
-                <div class="form-group">
-                    <label>Nombre</label>
-                    <input type="text" placeholder="NOMBRE" required>
-                </div>
-                <div class="form-group">
-                    <label>Apellido</label>
-                    <input type="text" placeholder="APELLIDO" required>
-                </div>
-                <div class="form-group">
-                    <label>Correo Electrónico</label>
-                    <input type="email" placeholder="CORREO ELECTRÓNICO" required>
-                </div>
-                <div class="form-group">
-                    <label>Teléfono</label>
-                    <input type="tel" placeholder="TELÉFONO" required>
-                </div>
-                <div class="form-group span-all">
-                    <label>Mensaje</label>
-                    <textarea></textarea>
-                </div>
-                <label class="checkbox span-all">
-                    <input type="checkbox" required>
-                    <span class="checkmark"></span>
-                    <p>Acepto la política de privacidad</p>
-                </label>
-                <div class="form-group span-all">
-                    <button class="submit-btn">ENVIAR</button> 
-                </div>
-            </form>
-        </div>
+            <div class="nav-section">
+                <nav>
+                    <a href="index.html">INICIO</a>
+                    <p>.</p>
+                    <a href="entradas.html">ENTRADAS</a>
+                    <p>.</p>
+                    <a href="guia.html">GUÍA</a>
+                    <p>.</p>
+                    <a href="artistas.html">ARTISTAS</a>
+                </nav>
+            </div>
 
-        <div class="copy">
-            <p>Copyright 2026 - &copy;</p>
+            <!-- Formulario colocado antes del copyright -->
+            <div class="formulario" id="formulario">
+                <div class="cabecera-formulario">
+                    <div class="contact-header">
+                        <h2 class="contact-title">NO TE PIERDAS NADA</h2>
+                        <p class="contact-subtitle">REGÍSTRATE PARA ENTERARTE DE LAS ÚLTIMAS NOTICIAS</p>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label>Nombre</label>
+                        <input type="text" placeholder="NOMBRE" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Apellido</label>
+                        <input type="text" placeholder="APELLIDO" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" placeholder="CORREO ELECTRÓNICO" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono</label>
+                        <input type="tel" placeholder="TELÉFONO" required>
+                    </div>
+                    <div class="form-group span-all">
+                        <label>Mensaje</label>
+                        <textarea></textarea>
+                    </div>
+                    <label class="checkbox span-all">
+                        <input type="checkbox" required>
+                        <span class="checkmark"></span>
+                        <p>Acepto la política de privacidad</p>
+                    </label>
+                    <div class="form-group span-all">
+                        <button class="submit-btn">ENVIAR</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="copy">
+                <p>Copyright 2026 - &copy;</p>
+            </div>
         </div>
-    </div>
-</footer>
+    </footer>
 
     <script>
         const navLinks = document.querySelector('.nav-links')

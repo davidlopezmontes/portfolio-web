@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Aquí se engancha el css -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Metal+Mania&family=New+Rocker&family=Pirata+One&display=swap"
+        rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <!-- Iconos -->
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+    <!--<a href="https://www.flaticon.com/free-icons/firecracker" title="firecracker icons">Firecracker icons created by POD Gladiator - Flaticon</a>-->
+
+    <title>Guía | Position : Absolute | Spain Tour</title>
+    <!--Logo web-->
+    <link rel="icon" type="image/png" href="img/fireworks.png">
+
+</head>
+
+<body class="font-[Nosifer] bg-gradient-to-t from-[#000000] to-[#a6c1ee] min-h-screen flex flex-col">
+    <header class="bg-white" z-50>
+        <nav class="flex justify-between items-center w-[94%] mx-auto">
+            <div>
+                <!-- Sustituir esta imagen por mi logo -->
+                <img class="shrink-0 w-20 lg:w-24" src="img/fireworks.png" alt="...">
+            </div>
+            <div
+                class="nav-links md:static absolute bg-black md:bg-white text-white md:text-black md:min-h-fit min-h-[60vh] left-0 top-[-100%] md:w-auto w-full flex justify-center items-center px-5 z-50">
+                <ul
+                    class="flex md:flex-row flex-col items-center md:gap-4 lg:gap-8 gap-12 text-xl md:text-lg lg:text-2xl">
+                    <li>
+                        <a class="hover:text-gray-500" href="index.html">INICIO</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-500" href="entradas.html">ENTRADAS</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-500" href="guia.html">GUÍA</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-500" href="artistas.html">ARTISTAS</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="#formulario"
+                    class="bg-[#a6c1ee] text-white text-base md:text-xl lg:text-2xl px-5 py-2 hover:bg-[#87acec] cursor-pointer inline-block">
+                    Registrarse
+                </a>
+                <ion-icon onclick="onToggleMenu(this)" name="menu" class="text-3xl cursor-pointer md:hidden"></ion-icon>
+                <!--<img name ="menu" src="img/barras.png" alt="Menú" class="w-8 h-8 cursor-pointer md:hidden">-->
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-1">
+
+    </main>
+    <!--ubicacion festival-->
+    <div class="mapa-ubicacion">
+        <h2 class="titulo-ubicacion">UBICACIÓN DEL EVENTO</h2>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2900.533797703149!2d-8.402881599999997!3d43.3658615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2e7c873de959a5%3A0xae255ecacc0b860c!2sMlle.%20de%20la%20Bater%C3%ADa%2C%20La%20Coru%C3%B1a!5e0!3m2!1ses!2ses!4v1795979479128!5m2!1ses!2ses"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+
+
+
+    <footer class="footer">
+        <div class="enlaces">
+            <div class="social">
+                <a href="https://instagram.com" target="_blank">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                </a>
+                <a href="https://tiktok.com" target="_blank">
+                    <ion-icon name="logo-tiktok"></ion-icon>
+                </a>
+                <a href="https://youtube.com" target="_blank">
+                    <ion-icon name="logo-youtube"></ion-icon>
+                </a>
+                <a href="https://x.com" target="_blank">
+                    <ion-icon name="logo-x"></ion-icon>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <nav>
+                    <a href="index.html">INICIO</a>
+                    <p>.</p>
+                    <a href="entradas.html">ENTRADAS</a>
+                    <p>.</p>
+                    <a href="guia.html">GUÍA</a>
+                    <p>.</p>
+                    <a href="artistas.html">ARTISTAS</a>
+                </nav>
+            </div>
+
+            <!-- Formulario colocado antes del copyright -->
+            <div class="formulario" id="formulario">
+                <div class="cabecera-formulario">
+                    <div class="contact-header">
+                        <h2 class="contact-title">NO TE PIERDAS NADA</h2>
+                        <p class="contact-subtitle">REGÍSTRATE PARA ENTERARTE DE LAS ÚLTIMAS NOTICIAS</p>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label>Nombre</label>
+                        <input type="text" placeholder="NOMBRE" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Apellido</label>
+                        <input type="text" placeholder="APELLIDO" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" placeholder="CORREO ELECTRÓNICO" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono</label>
+                        <input type="tel" placeholder="TELÉFONO" required>
+                    </div>
+                    <div class="form-group span-all">
+                        <label>Mensaje</label>
+                        <textarea></textarea>
+                    </div>
+                    <label class="checkbox span-all">
+                        <input type="checkbox" required>
+                        <span class="checkmark"></span>
+                        <p>Acepto la política de privacidad</p>
+                    </label>
+                    <div class="form-group span-all">
+                        <button class="submit-btn">ENVIAR</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="copy">
+                <p>Copyright 2026 - &copy;</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navLinks = document.querySelector('.nav-links')
+        function onToggleMenu(e) {
+            e.name = e.name === 'menu' ? 'close' : 'menu'
+            navLinks.classList.toggle('top-[-100%]')
+            navLinks.classList.toggle('top-24')
+        }
+    </script>
+
+</body>
+
+</html>
